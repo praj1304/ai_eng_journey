@@ -10,6 +10,12 @@ A Python script that calls the Groq API using the `openai/gpt-oss-120b` model an
 - Chat message format (`role` and `content`)
 - Keeping API keys safe with `.env` and `.gitignore`
 
+
+## Day 2: System role + temperature
+- The system role defines who the model is and how it should behave
+- Temperature controls randomness: low for facts, high for creativity
+- Even at `temperature=0`, outputs can vary slightly between runs
+
 ## Setup
 1. Clone the repo
 2. Create a `.env` file with `GROQ_API_KEY=your_key_here`
