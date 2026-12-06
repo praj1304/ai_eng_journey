@@ -1,13 +1,17 @@
-# Python-generated files
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+
+# Python
 __pycache__/
 *.py[oc]
 build/
 dist/
 wheels/
 *.egg-info
-
-# Virtual environments
-.venv
-.env
-.env.*
-!.env.example
+# Editor settings
+.vscode/
