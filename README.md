@@ -24,3 +24,9 @@ A Python script that calls the Groq API using the `openai/gpt-oss-120b` model an
 
 ## Tech
 Python, Groq API, python-dotenv, uv
+
+### Day 3: Tokens and max_tokens
+- Tokens are chunks of text; usage = prompt + completion tokens
+- `max_tokens` caps output, doesn't guarantee length
+- `finish_reason`: `stop` = complete, `length` = truncated
+- Reasoning models spend completion tokens on hidden thinking
