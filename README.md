@@ -16,17 +16,24 @@ A Python script that calls the Groq API using the `openai/gpt-oss-120b` model an
 - Temperature controls randomness: low for facts, high for creativity
 - Even at `temperature=0`, outputs can vary slightly between runs
 
-## Setup
-1. Clone the repo
-2. Create a `.env` file with `GROQ_API_KEY=your_key_here`
-3. Run `uv sync`
-4. Run `python hello_llm.py`
-
-## Tech
-Python, Groq API, python-dotenv, uv
-
 ### Day 3: Tokens and max_tokens
 - Tokens are chunks of text; usage = prompt + completion tokens
 - `max_tokens` caps output, doesn't guarantee length
 - `finish_reason`: `stop` = complete, `length` = truncated
 - Reasoning models spend completion tokens on hidden thinking
+
+### Day 4: Structured output with Pydantic
+- LLMs return text; code needs structure, so we ask for JSON
+- Pydantic class defines the schema; `model_json_schema()` gives it to the LLM
+- `response_format={"type": "json_object"}` guarantees valid JSON, not a matching schema
+- `model_validate_json()` parses and validates the response into a typed object
+
+## Setup
+1. Clone the repo
+2. Create a `.env` file with `GROQ_API_KEY=your_key_here`
+3. Run `uv sync`
+4. Run `python file`
+
+## Tech
+Python, Groq API, python-dotenv, uv
+
