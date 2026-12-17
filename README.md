@@ -28,6 +28,11 @@ A Python script that calls the Groq API using the `openai/gpt-oss-120b` model an
 - `response_format={"type": "json_object"}` guarantees valid JSON, not a matching schema
 - `model_validate_json()` parses and validates the response into a typed object
 
+### First Project: Resume Parser
+- Reads a PDF with `pypdf`, extracts structured data with Groq + Pydantic
+- Output validated into a typed `ResumeParser` object
+- Learned: shadowed imports (a local `groq` folder broke the install), `uv` workspace errors, why `read_csv` can't read PDFs
+ 
 ## Setup
 1. Clone the repo
 2. Create a `.env` file with `GROQ_API_KEY=your_key_here`
