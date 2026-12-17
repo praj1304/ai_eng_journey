@@ -1,0 +1,12 @@
+[project]
+name = "first-proj"
+version = "0.1.0"
+description = "Resume parser using Groq"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "groq",
+    "pydantic",
+    "python-dotenv",
+    "pypdf",
+]

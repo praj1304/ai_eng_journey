@@ -15,3 +15,5 @@ wheels/
 *.egg-info
 # Editor settings
 .vscode/
+*.pdf
+venv/
